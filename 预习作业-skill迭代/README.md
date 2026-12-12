@@ -35,3 +35,6 @@ python verify.py
 git diff skill-v1:预习作业-skill迭代/skill/v1/source/SKILL.md skill-v7:预习作业-skill迭代/skill/v7/source/SKILL.md
 git log --oneline --decorate -- .
 ```
+
+
+[查看 Git 差异图、入口逐行对比与实验结果](report/evolution.md) · [自检变体](experiments/preview-check/SKILL.md)
